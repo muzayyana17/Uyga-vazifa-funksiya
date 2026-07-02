@@ -1,0 +1,3 @@
+def ortacha_top(royxat):
+    return sum(royxat)/len(royxat)
+print((ortacha_top([10,20,30,40])))
